@@ -1,0 +1,30 @@
+{
+  "date": null,
+  "collected_at": null,
+  "records": [
+    {
+      "account_id": "yui-sakurai-x",
+      "platform": "x",
+      "username": "yui_fz0221",
+      "followers": null,
+      "status": "pending",
+      "detail": "X_BEARER_TOKENを設定して取得してください。"
+    },
+    {
+      "account_id": "yui-sakurai-instagram",
+      "platform": "instagram",
+      "username": "yui.sakurai_7",
+      "followers": null,
+      "status": "unavailable",
+      "detail": "一般公開アカウント向けの公式API取得経路が未確立です。"
+    },
+    {
+      "account_id": "yui-sakurai-tiktok",
+      "platform": "tiktok",
+      "username": "sakuraiyui2",
+      "followers": null,
+      "status": "unavailable",
+      "detail": "公式Display APIの統計情報は対象ユーザー本人の認可が必要です。"
+    }
+  ]
+}
