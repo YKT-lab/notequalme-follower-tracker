@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>SNS Follower Tracker | 櫻井優衣</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <p class="eyebrow">SNS FOLLOWER TRACKER / PILOT</p>
+        <h1>櫻井優衣</h1>
+        <p class="sub">FRUITS ZIPPER · 公式SNSフォロワー推移</p>
+      </div>
+      <a class="profile" href="https://fruitszipper.asobisystem.com/feature/sakuraiyui" target="_blank" rel="noreferrer">公式プロフィール ↗</a>
+    </header>
+
+    <section class="summary">
+      <div><span>最終取得日</span><strong id="collected-date">未取得</strong></div>
+      <div><span>取得成功</span><strong id="success-count">0 / 3</strong></div>
+      <div><span>自動取得</span><strong>毎日 23:00 JST</strong></div>
+    </section>
+
+    <section>
+      <div class="section-heading"><h2>プラットフォーム別</h2><span id="updated-at">データを読み込み中…</span></div>
+      <div id="accounts" class="accounts"></div>
+    </section>
+
+    <section class="history-section">
+      <div class="section-heading"><h2>記録履歴</h2><span>取得できた値のみ表示</span></div>
+      <div id="history" class="history empty">履歴はまだありません。</div>
+    </section>
+
+    <footer>取得できなかった値は空欄として扱い、0や前回値で補完しません。</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
