@@ -9,8 +9,8 @@ const number = value => Number.isInteger(value) ? value.toLocaleString("ja-JP") 
 
 async function load() {
   const [latest, accountsData] = await Promise.all([
-    fetch("../data/latest.json").then(r => r.json()),
-    fetch("../data/accounts.json").then(r => r.json())
+    fetch("./data/latest.json").then(r => r.json()),
+    fetch("./data/accounts.json").then(r => r.json())
   ]);
   const records = latest.records || [];
   const byId = new Map(records.map(r => [r.account_id, r]));
@@ -33,8 +33,7 @@ async function load() {
   }).join("");
 
   const history = document.getElementById("history");
-  const successful = records.filter(r => r.status === "success");
-  if (!latest.date || !successful.length) {
+  if (!latest.date || !records.some(r => r.status === "success")) {
     history.className = "history empty";
     history.textContent = "取得成功した履歴はまだありません。";
     return;
