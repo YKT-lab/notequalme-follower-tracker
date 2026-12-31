@@ -1,0 +1,13 @@
+:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#252725;background:#f7f7f5;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:980px;margin:0 auto;padding:56px 24px 36px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px}
+.eyebrow{font-size:11px;letter-spacing:.16em;color:#7b817b;font-weight:700}h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.05em;margin:12px 0 4px}.sub{color:#737a73;margin:0}
+.profile{color:#333;text-decoration:none;border:1px solid #d9ddd7;border-radius:999px;padding:10px 15px;font-size:13px;white-space:nowrap}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:42px}.summary>div,.account,.history{background:#fff;border:1px solid #e8eae6;border-radius:16px;padding:20px}
+.summary span,.account .meta{display:block;color:#818780;font-size:12px}.summary strong{display:block;font-size:20px;margin-top:9px}
+.section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 14px}.section-heading h2{font-size:18px;margin:0}.section-heading span{font-size:12px;color:#858b84}
+.accounts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.account-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.platform{font-weight:700;text-transform:capitalize}.status{font-size:11px;padding:5px 8px;border-radius:99px;background:#f1f2ef;color:#626960}
+.count{font-size:29px;font-weight:700;letter-spacing:-.04em;margin:22px 0 5px}.count.na{font-size:17px;color:#9a9f98;letter-spacing:0}.delta{font-size:12px;color:#818780;min-height:18px}.account a{display:inline-block;margin-top:18px;color:#515951;font-size:12px;text-decoration:none;border-bottom:1px solid #cfd4cd;padding-bottom:2px}
+.history{padding:0;overflow:hidden}.history-row{display:grid;grid-template-columns:130px 1fr 1fr 1fr;gap:12px;padding:14px 18px;border-bottom:1px solid #eff0ed;font-size:13px}.history-row:last-child{border:0}.history-head{color:#858b84;background:#fafaf9;font-size:11px}.empty{padding:20px;color:#858b84;font-size:13px}
+.history-section{margin-top:40px}footer{margin-top:36px;color:#8a9089;font-size:11px;line-height:1.7}
+@media(max-width:700px){.wrap{padding:32px 16px}.summary,.accounts{grid-template-columns:1fr}.summary>div{padding:15px}.summary strong{font-size:18px}.history-row{grid-template-columns:90px 1fr 1fr 1fr;gap:6px;padding:12px 9px;font-size:11px}header{align-items:flex-start;flex-direction:column}.profile{font-size:12px}}
