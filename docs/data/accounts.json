@@ -1,7 +1,31 @@
 {
   "accounts": [
-    {"id":"yui-sakurai-x","member_id":"yui-sakurai","platform":"x","username":"yui_fz0221","url":"https://x.com/yui_fz0221"},
-    {"id":"yui-sakurai-instagram","member_id":"yui-sakurai","platform":"instagram","username":"yui.sakurai_7","url":"https://www.instagram.com/yui.sakurai_7/"},
-    {"id":"yui-sakurai-tiktok","member_id":"yui-sakurai","platform":"tiktok","username":"sakuraiyui2","url":"https://www.tiktok.com/@sakuraiyui2"}
+    {
+      "id": "yui-sakurai-x",
+      "member_id": "yui-sakurai",
+      "platform": "x",
+      "username": "yui_fz0221",
+      "url": "https://x.com/yui_fz0221",
+      "collection": "api",
+      "status": "configured"
+    },
+    {
+      "id": "yui-sakurai-instagram",
+      "member_id": "yui-sakurai",
+      "platform": "instagram",
+      "username": "yui.sakurai_7",
+      "url": "https://www.instagram.com/yui.sakurai_7/",
+      "collection": "not_available",
+      "status": "needs_api_route"
+    },
+    {
+      "id": "yui-sakurai-tiktok",
+      "member_id": "yui-sakurai",
+      "platform": "tiktok",
+      "username": "sakuraiyui2",
+      "url": "https://www.tiktok.com/@sakuraiyui2",
+      "collection": "authorization_required",
+      "status": "needs_authorization"
+    }
   ]
 }

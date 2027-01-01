@@ -1,14 +1,14 @@
 {
-  "date": null,
-  "collected_at": null,
+  "date": "2027-01-02",
+  "collected_at": "2027-01-01T21:13:30.172Z",
   "records": [
     {
       "account_id": "yui-sakurai-x",
       "platform": "x",
       "username": "yui_fz0221",
       "followers": null,
-      "status": "pending",
-      "detail": "X_BEARER_TOKENを設定して取得してください。"
+      "status": "unavailable",
+      "detail": "GitHub Secret X_BEARER_TOKEN が未設定です。"
     },
     {
       "account_id": "yui-sakurai-instagram",
@@ -16,7 +16,7 @@
       "username": "yui.sakurai_7",
       "followers": null,
       "status": "unavailable",
-      "detail": "一般公開アカウント向けの公式API取得経路が未確立です。"
+      "detail": "対象アカウントの種別とMeta API権限を確認できていないため、未取得です。"
     },
     {
       "account_id": "yui-sakurai-tiktok",
@@ -24,7 +24,7 @@
       "username": "sakuraiyui2",
       "followers": null,
       "status": "unavailable",
-      "detail": "公式Display APIの統計情報は対象ユーザー本人の認可が必要です。"
+      "detail": "公式APIのfollower_countには user.info.stats 権限と対象ユーザー本人の認可が必要です。"
     }
   ]
 }
